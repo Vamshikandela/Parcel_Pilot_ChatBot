@@ -6,15 +6,7 @@ ParcelPilotChatbot is an **agentic AI support and operations chatbot** built to 
 
 The system combines **LangGraph-based agents, RAG, FAISS vector search, structured-data tools, access control, trust/source-authority resolution, and confirmation-based actions** in a Streamlit interface.
 
----
 
-## 👨‍💻 Author
-
-**Vamshi Kandela**
-
-- 📧 Email: `vamshikandela29@gmail.com`
-- 💼 LinkedIn: [Kandela Vamshi](https://linkedin.com/in/kandela-vamshi-2b4457258)
-- 🐙 GitHub: [Vamshikandela](https://github.com/Vamshikandela)
 
 ---
 
@@ -468,6 +460,16 @@ Building solutions with:
 `Python` · `SQL` · `Machine Learning` · `Generative AI` · `RAG` · `LangChain` · `LangGraph` · `Agentic AI`
 
 ---
+
+---
+
+## 👨‍💻 Author
+
+**Vamshi Kandela**
+
+- 📧 Email: `vamshikandela29@gmail.com`
+- 💼 LinkedIn: [Kandela Vamshi](https://linkedin.com/in/kandela-vamshi-2b4457258)
+- 🐙 GitHub: [Vamshikandela](https://github.com/Vamshikandela)
 
 ## 📄 License
 
