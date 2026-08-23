@@ -1,0 +1,58 @@
+[
+  {
+    "escalation_id": "ESC-0001",
+    "account_id": "ACCT-001",
+    "reason": "Shipment issue requires investigation",
+    "priority": "high",
+    "created_at": "2026-08-22T19:12:17.979679",
+    "status": "open"
+  },
+  {
+    "escalation_id": "ESC-0002",
+    "account_id": "ACCT-001",
+    "reason": "Shipment issue requires investigation",
+    "priority": "high",
+    "created_at": "2026-08-22T19:13:39.512836",
+    "status": "open"
+  },
+  {
+    "escalation_id": "ESC-0003",
+    "account_id": "ACCT-001",
+    "reason": "SLA breach for TKT-501",
+    "priority": "urgent",
+    "created_at": "2026-08-23T15:29:52.563118",
+    "status": "open"
+  },
+  {
+    "escalation_id": "ESC-0004",
+    "account_id": "ACCT-001",
+    "reason": "SLA breach for TKT-501",
+    "priority": "urgent",
+    "created_at": "2026-08-23T15:32:22.222369",
+    "status": "open"
+  },
+  {
+    "escalation_id": "ESC-0005",
+    "account_id": "ACCT-001",
+    "reason": "TKT-501 has breached its SLA",
+    "priority": "urgent",
+    "created_at": "2026-08-23T16:18:14.967002",
+    "status": "open"
+  },
+  {
+    "escalation_id": "ESC-0006",
+    "account_id": "ACCT-001",
+    "reason": "SLA breach for TKT-501",
+    "priority": "urgent",
+    "created_at": "2026-08-23T17:00:20.916497",
+    "status": "open"
+  },
+  {
+    "escalation_id": "ESC-0007",
+    "account_id": "ACCT-001",
+    "reason": "SLA breach for TKT-501",
+    "priority": "urgent",
+    "created_at": "2026-08-23T18:24:23.123268",
+    "status": "open"
+  }
+]
