@@ -447,21 +447,8 @@ The project supports testing across:
 - **UI:** Streamlit
 - **Deployment:** Streamlit Cloud
 
----
 
-## 👤 Author
 
-### Vamshi Kandela
-
-**AI/ML Engineer**
-
-Building solutions with:
-
-`Python` · `SQL` · `Machine Learning` · `Generative AI` · `RAG` · `LangChain` · `LangGraph` · `Agentic AI`
-
----
-
----
 
 ## 👨‍💻 Author
 
