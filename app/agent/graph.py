@@ -34,7 +34,7 @@ AUTHENTICATED_ACCOUNT_ID = "ACCT-001"
 # ============================================================
 
 llm = ChatGroq(
-    model="llama-3.3-70b-versatile"",
+    model="llama-3.3-70b-versatile",
     temperature=0,
     api_key=os.getenv("GROQ_API_KEY"),
 )
