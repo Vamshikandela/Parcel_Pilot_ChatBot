@@ -10,7 +10,7 @@ langchain-huggingface
 # ==============================
 # API MODEL
 # ==============================
-langchain-mistralai
+#langchain-mistralai
 langchain-groq
 # ==============================
 # RAG / Document Processing
