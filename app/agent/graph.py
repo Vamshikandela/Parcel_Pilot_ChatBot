@@ -3,8 +3,6 @@ import json
 
 
 from dotenv import load_dotenv
-# from langchain_groq import ChatGroq
-from langchain_groq import ChatGroq
 from langchain_google_genai import ChatGoogleGenerativeAI
 
 from app.tools.data_tools import (
