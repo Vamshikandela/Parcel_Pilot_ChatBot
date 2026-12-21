@@ -5,7 +5,8 @@ import json
 from dotenv import load_dotenv
 # from langchain_groq import ChatGroq
 from langchain_groq import ChatGroq
-
+from langchain_google_genai import ChatGoogleGenerativeAI
+llm = ChatGoogleGenerativeAI(model="gemini-2.0-flash", temperature=0.3)
 
 from app.tools.data_tools import (
     lookup_order,
@@ -33,10 +34,9 @@ AUTHENTICATED_ACCOUNT_ID = "ACCT-001"
 # MODEL
 # ============================================================
 
-llm = ChatGroq(
-    model="llama-3.1-8b-instant",
+llm = ChatGoogleGenerativeAI(model="gemini-2.0-flash", temperature=0.3)
     temperature=0,
-    api_key=os.getenv("GROQ_API_KEY"),
+    api_key=os.getenv("GEMINI_API_KEY"),
 )
 
 
