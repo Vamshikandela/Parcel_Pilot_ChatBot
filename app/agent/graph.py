@@ -6,7 +6,6 @@ from dotenv import load_dotenv
 # from langchain_groq import ChatGroq
 from langchain_groq import ChatGroq
 from langchain_google_genai import ChatGoogleGenerativeAI
-llm = ChatGoogleGenerativeAI(model="gemini-2.0-flash", temperature=0.3)
 
 from app.tools.data_tools import (
     lookup_order,
