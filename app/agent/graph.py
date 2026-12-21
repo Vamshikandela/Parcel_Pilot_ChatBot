@@ -292,6 +292,25 @@ def confirm_escalation(
 # ============================================================
 
 PENDING_ESCALATION = None
+
+
+
+
+
+def get_text(content):
+    """Convert Gemini content (string or list of blocks) to plain text."""
+    if isinstance(content, str):
+        return content
+    if isinstance(content, list):
+        parts = []
+        for block in content:
+            if isinstance(block, dict):
+                if block.get("type") == "text":
+                    parts.append(block.get("text", ""))
+            elif isinstance(block, str):
+                parts.append(block)
+        return "".join(parts)
+    return str(content)
 # ============================================================
 # CHAT
 # ============================================================
@@ -472,7 +491,7 @@ def chat(
                         "Human review is required."
                     )
 
-            return response.content
+            return get_text(response.content)
 
         # ----------------------------------------------------
         # ASSISTANT TOOL-CALL MESSAGE
