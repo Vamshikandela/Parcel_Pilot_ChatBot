@@ -33,7 +33,7 @@ AUTHENTICATED_ACCOUNT_ID = "ACCT-001"
 # MODEL
 # ============================================================
 
-llm = ChatGoogleGenerativeAI(model="gemini-2.0-flash", temperature=0.3)
+llm = ChatGoogleGenerativeAI(model="gemini-2.0-flash",
     temperature=0,
     api_key=os.getenv("GEMINI_API_KEY"),
 )
