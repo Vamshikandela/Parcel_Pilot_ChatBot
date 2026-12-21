@@ -3,7 +3,9 @@ import json
 
 
 from dotenv import load_dotenv
-from langchain_mistralai import ChatMistralAI
+# from langchain_groq import ChatGroq
+from langchain_groq import ChatGroq
+
 
 from app.tools.data_tools import (
     lookup_order,
@@ -31,11 +33,10 @@ AUTHENTICATED_ACCOUNT_ID = "ACCT-001"
 # MODEL
 # ============================================================
 
-llm = ChatMistralAI(
-    model="mistral-medium-latest",
+llm = Chatgroq(
+    model="llama-3.3-70b-versatile"",
     temperature=0,
-    streaming=False,
-    api_key=os.getenv("MISTRAL_API_KEY"),
+    api_key=os.getenv("GROQ_API_KEY"),
 )
 
 
