@@ -13,6 +13,13 @@ langchain-huggingface
 #langchain-mistralai
 #langchain-groq
 langchain_google_genai 
+
+
+langchain-google-genai>=3.0.0
+langchain-core
+
+
+
 # ==============================
 # RAG / Document Processing
 # ==============================
